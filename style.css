@@ -1,0 +1,158 @@
+body {
+    background-color: #3a3737;
+}
+
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 20px;
+}
+
+a:hover {
+    color: #51ff3a;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: yellow;
+}
+
+h1 {
+    color: #faf9f9;
+    text-align: center;
+} 
+
+h3 {
+    color: #faf9f9;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.header {
+    background-color: #45836b;
+    height: 120px;
+    padding: 10px;
+}
+
+.navmenu {
+text-align: center;
+}
+
+img {
+    width: 240px;
+    filter: blur(15px);
+    transition: 1s;
+}
+
+img:hover {
+    width: 240px;
+    filter: none;
+    transition: 1s;
+}
+
+button:active {
+    transform: scale(1.5);
+}
+
+.main   {
+    background-color: #490952;
+    padding: 15px;
+    height: 3900px;
+}
+
+.block {
+    background-color: #0d1be4;
+    height: 1200px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.block2 {
+    background-color: #0d1be4;
+    height: 1200px;
+    margin: 10px;
+    padding: 10px;
+    color: #faf9f9;
+    text-align: center;
+}
+
+.block3 {
+    background-color: #0d1be4;
+    height: 1200px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+
+.card {
+    background-color: #fff;
+    width: 300px;
+    height: 300px;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-photo {
+    width: 80%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.card-button {
+    width: 90px;
+    height: 40px;
+    background-color: rgb(10, 10, 10);
+    color: #fff;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px;
+
+}
+
+.card-button:hover {
+    background-color: red;
+    color: #fff;
+    transition: 1s;
+}
+
+.block p {
+    text-align: left;
+    color: #ffffff;
+}
+
+.block2 p {
+    text-align: left;
+    color: #ffffff;
+}
+
+.auto1 img {
+    width: 500px;
+} 
+
+.auto2 img {
+    width: 300px;
+} 
+
+.auto2 p {
+    text-align: left;
+} 
+
+.footer {
+    background-color: #000000;
+    height: 150px;
+    text-align: left;
+    color: #faf9f9;
+    padding: 5px;
+}
+
+.text   {
+    padding-left: 40px;
+}
